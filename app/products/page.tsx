@@ -1,22 +1,25 @@
 import React from 'react'
 import Image from 'next/image'
 import CallToAction from "@/components/CallToAction";
+import pcPackagesImage from "@/assets/Products/pcpackagesImage.png";
+import laptopImage from "@/assets/Products/laptopImage.png";
+import printerImage from "@/assets/Products/printerImage.png";
 
 const products = [
   {
-    image: "photo-1593640408182-31c70c8268f5",
+    image: pcPackagesImage,
     title: "Computer Sets & Packages",
     description:
       "Complete desktop computer sets and customized packages for home, school, office, and business use, available in a range of specifications and budgets.",
   },
   {
-    image: "photo-1496181133206-80ce9b88a853",
+    image: laptopImage,
     title: "Laptops",
     description:
       "A selection of laptops for students, professionals, business users, and everyday computing needs.",
   },
   {
-    image: "photo-1612815154858-60aa4c59eaa6",
+    image: printerImage,
     title: "Printers",
     description:
       "Inkjet, ink tank, laser, and multifunction printers suited for home offices, schools, and business operations, along with compatible supplies.",
@@ -79,11 +82,11 @@ export default function page() {
                   className="rounded-2xl border border-border bg-muted/30 p-6 transition-colors hover:bg-muted"
                 >
                   <Image
-                    src={imageUrl(image)}
+                    src={typeof image === "string" ? imageUrl(image) : image}
                     alt={title}
                     width={900}
                     height={520}
-                    className="h-40 w-full rounded-xl object-cover"
+                    className="h-40 w-full rounded-xl object-fill"
                   />
                   <h3 className="mt-5 font-semibold">{title}</h3>
                   <p className="mt-2 text-sm leading-6 text-muted-foreground">

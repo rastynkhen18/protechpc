@@ -124,7 +124,7 @@ export default function ContactPage() {
               Let&apos;s Power Up Your Technology
             </h2>
             <p className="mt-5 max-w-md leading-7 text-muted-foreground">
-              Need help with a PC, POS system, laptop, or printer? Get in touch
+              Need help with a PC, laptop, printer, or POS system? Get in touch
               with our team and let&apos;s find the right solution for your business.
             </p>
 

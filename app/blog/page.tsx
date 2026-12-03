@@ -62,9 +62,6 @@ export default function BlogPage() {
         <div className="border-t border-border pt-16 sm:pt-20">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                ProTechPC Blog
-              </p>
               <h1
                 id="blog-title"
                 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl"

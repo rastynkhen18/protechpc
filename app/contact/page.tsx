@@ -206,8 +206,8 @@ export default function ContactPage() {
                     value={subject}
                     onChange={(event) => setSubject(event.target.value)}
                   >
-                    <option value="">
-
+                    <option value="" disabled>
+                      Select a subject
                     </option>
                     {subjectOptions.map((option) => (
                       <option key={option} value={option}>

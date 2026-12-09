@@ -24,7 +24,6 @@ import {
 import FadeInOnView from "@/components/FadeInOnView";
 import { Button } from "@/components/ui/button";
 import PartnersMarquee from "@/components/partnersMarquee";
-import ClientsMarquee from "@/components/clientsMarquee";
 import CallToAction from "@/components/CallToAction";
 
 
@@ -529,7 +528,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <ClientsMarquee />
           </FadeInOnView>
         </div>
       </section>
